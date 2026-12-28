@@ -11,13 +11,13 @@
 html{scroll-behavior:smooth}
 body{margin:0;font-family:'Nunito Sans',sans-serif;background:var(--mint);color:var(--ink);line-height:1.6}
 h1,h2,.arabic{font-family:'Amiri',serif;line-height:1.35}
-nav{position:sticky;top:0;background:#fff;display:flex;justify-content:center;gap:20px;padding:12px;border-bottom:2px solid var(--gold)}
+nav{position:sticky;top:0;background:#fff;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 16px;padding:10px;border-bottom:2px solid var(--gold)}
 nav a{color:var(--green);font-weight:700;text-decoration:none}
 header{background:var(--green);color:#fff;text-align:center;padding:56px 20px 64px;border-radius:0 0 50% 50% / 0 0 36px 36px}
 header h1{font-size:2.2rem;margin:12px 0}
 .arabic{font-size:1.7rem;color:#f0d58c;margin:0}
 .btn{display:inline-block;background:var(--gold);color:var(--ink);padding:13px 26px;border-radius:30px;font-weight:700;text-decoration:none;margin-top:12px}
-section{max-width:640px;margin:0 auto;padding:36px 20px 0;scroll-margin-top:50px}
+section{max-width:640px;margin:0 auto;padding:36px 20px 0;scroll-margin-top:90px}
 h2{color:var(--green);font-size:1.8rem;margin:0 0 12px;text-align:center}
 .item{display:block;background:#fff;border-left:5px solid var(--gold);border-radius:8px;padding:14px 16px;margin-bottom:12px;color:var(--ink);text-decoration:none}
 .item b{display:block;color:var(--green);font-size:1.15rem}
@@ -30,11 +30,19 @@ footer{background:var(--green);color:#fff;text-align:center;padding:32px 20px;ma
   <a href="#about">About</a>
   <a href="#courses">Courses</a>
   <a href="#learn">Learn</a>
+  <a href="#quran">Quran</a>
+  <a href="#duas">Duas</a>
   <a href="#books">Books</a>
   <a href="#contact">Contact</a>
 </nav>
 
 <header>
+  <svg viewBox="100 40 400 510" width="120" height="153" role="img" aria-label="Al-Kauthar logo" style="outline:0"><path d="M110 540V270C110 170 230 130 300 48C370 130 490 170 490 270V540Z" fill="#08402f" stroke="#c6a052" stroke-width="6"/>
+<path d="M128 522V274C128 188 234 150 300 75C366 150 472 188 472 274V522Z" fill="none" stroke="#c6a052" stroke-width="3"/>
+<g stroke="#c6a052" stroke-width="5" stroke-linecap="round"><path d="M300 132V176" transform="rotate(-90.0 300 232)"/><path d="M300 150V176" transform="rotate(-67.5 300 232)"/><path d="M300 132V176" transform="rotate(-45.0 300 232)"/><path d="M300 150V176" transform="rotate(-22.5 300 232)"/><path d="M300 132V176" transform="rotate(0.0 300 232)"/><path d="M300 150V176" transform="rotate(22.5 300 232)"/><path d="M300 132V176" transform="rotate(45.0 300 232)"/><path d="M300 150V176" transform="rotate(67.5 300 232)"/><path d="M300 132V176" transform="rotate(90.0 300 232)"/></g><circle cx="300" cy="232" r="24" fill="#c6a052"/>
+<path d="M297 336C260 300 212 292 168 308L180 394C220 382 264 390 297 418ZM303 336C340 300 388 292 432 308L420 394C380 382 336 390 303 418Z" fill="#fbf8ef"/>
+<path d="M168 410C214 396 262 402 300 434C338 402 386 396 432 410" fill="none" stroke="#c6a052" stroke-width="7" stroke-linecap="round"/>
+<path d="M232 432L368 500M368 432L232 500" stroke="#c6a052" stroke-width="13" stroke-linecap="round"/></svg>
   <p class="arabic" lang="ar" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
   <h1>Al-Kauthar Online Quran Academy</h1>
   <p>Quran and the teachings of Muhammad and Aal-e-Muhammad for Shia children</p>
@@ -44,6 +52,7 @@ footer{background:var(--green);color:#fff;text-align:center;padding:32px 20px;ma
 <section id="about">
 <h2>About Us</h2>
 <p>Al-Kauthar Online Quran Academy teaches Shia children the Quran and the teachings of the Ahl al-Bayt (peace be upon them) through online classes.</p>
+<div class="hadith"><p class="arabic" lang="ar" dir="rtl" style="color:#0b4f3a">خِيَارُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ إِلَى غَيْرِهِ</p><p>"The best of you are those who learn the Quran and teach it to others."<br><small>Prophet Muhammad (peace be upon him and his family), Al-Amali of Shaykh al-Tusi</small></p></div><br>
 <div class="hadith"><p class="arabic" lang="ar" dir="rtl" style="color:#0b4f3a">إِنِّي تَارِكٌ فِيكُمُ الثَّقَلَيْنِ كِتَابَ اللّٰهِ وَعِتْرَتِي أَهْلَ بَيْتِي</p><p>I am leaving among you two weighty things: the Book of Allah and my family, my Ahl al-Bayt.<br><small>Prophet Muhammad (peace be upon him and his family), Hadith al-Thaqalayn</small></p></div><br>
 <div class="hadith"><p class="arabic" lang="ar" dir="rtl" style="color:#0b4f3a">وَتَعَلَّمُوا الْقُرْآنَ فَإِنَّهُ أَحْسَنُ الْحَدِيثِ، وَتَفَقَّهُوا فِيهِ فَإِنَّهُ رَبِيعُ الْقُلُوبِ</p><p>Learn the Quran, for it is the best of speech, and understand it, for it is the spring of hearts.<br><small>Imam Ali (peace be upon him), Nahj al-Balagha, Sermon 110</small></p></div>
 </section>
@@ -71,9 +80,24 @@ footer{background:var(--green);color:#fff;text-align:center;padding:32px 20px;ma
   <div class="item"><b>3. Set a class time</b>We agree on a time that suits you.</div>
 </section>
 
+<section id="quran">
+<h2>Holy Quran</h2>
+<a class="item" href="https://quran.com"><b>Full Quran</b>Read online on Quran.com</a>
+<a class="item" href="https://quran.com/1"><b>Surah al-Fatiha</b>Surah 1</a>
+<a class="item" href="https://quran.com/36"><b>Surah Yasin</b>Surah 36</a>
+<a class="item" href="https://quran.com/55"><b>Surah ar-Rahman</b>Surah 55</a>
+<a class="item" href="https://quran.com/112"><b>Surah al-Ikhlas</b>Surah 112</a>
+</section>
+
+<section id="duas">
+<h2>Duas</h2>
+<div class="item"><b>For knowledge</b><p class="arabic" lang="ar" dir="rtl" style="color:#0b4f3a">رَبِّ زِدْنِي عِلْمًا</p>My Lord, increase me in knowledge. (Quran 20:114)</div>
+<div class="item"><b>For parents</b><p class="arabic" lang="ar" dir="rtl" style="color:#0b4f3a">رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا</p>My Lord, have mercy on them, as they raised me when I was small. (Quran 17:24)</div>
+<div class="item"><b>For good in both worlds</b><p class="arabic" lang="ar" dir="rtl" style="color:#0b4f3a">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</p>Our Lord, give us good in this world and good in the hereafter, and save us from the fire. (Quran 2:201)</div>
+</section>
+
 <section id="books">
-<h2>Books and Quran</h2>
-<a class="item" href="https://quran.com"><b>Read the Quran online</b>Opens Quran.com</a>
+<h2>Books</h2>
 <a class="item" href="https://www.al-islam.org/tags/nahj-al-balagha"><b>Nahj al-Balagha</b>Words of Imam Ali, on Al-Islam.org</a>
 <a class="item" href="https://supplications.al-islam.org/sahifa-sajjadiya/42-His-Supplication-when-completing-the-Quran.php"><b>Sahifa Sajjadiya</b>Dua 42, after reading the Quran</a>
 <a class="item" href="https://wa.me/923055423754?text=Please%20send%20me%20the%20Nazra%20Qaida"><b>Nazra Qaida</b>Ask for it on WhatsApp</a>
